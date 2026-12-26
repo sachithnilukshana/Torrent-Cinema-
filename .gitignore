@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Runtime storage & WhatsApp session data
+backend/storage/
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
